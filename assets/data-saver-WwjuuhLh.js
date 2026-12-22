@@ -1,0 +1,1 @@
+function e(e){return e.normalize(`NFD`).replace(/[\u0300-\u036f]/g,``).toLowerCase().replace(/[^a-z0-9]+/g,` `).trim()}function t(e,t){return e}function n(e=typeof navigator>`u`?void 0:navigator){let t=e?.connection;return!!t&&(t.type===`cellular`||t.saveData===!0)}function r(e,t){return!(e&&t)}export{t as i,r as n,e as r,n as t};
