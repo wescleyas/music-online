@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["assets/web-CaNRadA7.js","assets/dist-DIqEzMeg.js"])))=>i.map(i=>d[i]);
+import{t as e}from"./preload-helper-C38QqPuN.js";import{registerPlugin as t}from"./dist-DIqEzMeg.js";var n=t(`Browser`,{web:()=>e(()=>import(`./web-CaNRadA7.js`).then(e=>new e.BrowserWeb),__vite__mapDeps([0,1]))});export{n as Browser};
